@@ -1,3 +1,4 @@
+# utf-8
 """
 PROJETO: Automação de Login 
 OBJETIVO:
